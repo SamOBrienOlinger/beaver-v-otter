@@ -23,6 +23,10 @@ The ten proposed campuses and their catchment are fictional. The animals are sto
 - An interactive data-centre impact explorer.
 - Animal facts, collective-advocacy content and embedded learning videos.
 
+## Shared river campaign (optional)
+
+Open `campaign.html` from the homepage to play five linked decisions with both animal advocates. Manage ten fictional resource points, river health, community support and evidence; earlier safeguards change later outcomes. The interactive map and report reflect choices, and facilitator mode provides discussion prompts. All campaign values are authored teaching devices. The original two five-challenge routes remain unchanged. The campaign is session-only.
+
 ## Using the project
 
 1. Choose the Beaver or Otter as your river advocate.
@@ -117,3 +121,4 @@ No repository-level licence file is present in this snapshot. This README does n
 Repository maintained in [Sam O’Brien-Olinger’s GitHub account](https://github.com/SamOBrienOlinger). For a problem or suggested improvement, [open an issue](https://github.com/SamOBrienOlinger/beaver-v-otter/issues) with the affected page or command, steps to reproduce, and expected behaviour.
 
 [Back to top](#beaver-v-otter)
+
